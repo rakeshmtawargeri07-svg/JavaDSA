@@ -24,6 +24,5 @@ public class treeset{
         System.out.println("Floor of 15: " + TS.floor(15));
         System.out.println("Higher of 15: " + TS.higher(15));   
         System.out.println("Lower of 20: " + TS.lower(20));
-
     }
 }
