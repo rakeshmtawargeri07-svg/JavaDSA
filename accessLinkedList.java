@@ -9,8 +9,11 @@ public class accessLinkedList{
     x.add(8);
     x.add(89);
 
-    for (int i=0;i<x.size();i++){
-        System.out.println(x.get(i));
+    // for (int i=0;i<x.size();i++){
+    //     System.out.println(x.get(i));
+    // }
+    for(Object temp : x){
+        System.out.println(temp);
     }
     }
     
