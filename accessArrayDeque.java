@@ -16,7 +16,7 @@ public class accessArrayDeque{
         // }
 
         for(Object gf : ad){
-            System.out.println(gf);
+            System.out.println (gf);
         }
 
     }

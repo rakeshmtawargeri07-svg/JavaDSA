@@ -1,8 +1,7 @@
 import java.util.ArrayList;
-
 public class accessArrayList{
     public static void main(String [] Args){
-        ArrayList x=new ArrayList();
+        ArrayList x=new ArrayList(); 
         x.add(50);
         x.add(60);
         x.add(70);
